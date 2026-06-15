@@ -436,7 +436,7 @@ predikat: getGrade()
 
 try{
 
-await fetch("https://sweetcoconut345-cell.github.io/statistika-adventure1/",{
+await fetch("https://script.google.com/macros/s/AKfycbw0giRsQb6ImnLOoFTe0yIuxXH7DVVfFON9QpP2P4rBH9EaS7KCpDvPBvKgOYoMXUw/exec",{
 
 method:"POST",
 
