@@ -337,6 +337,7 @@ document.getElementById("progressBar").style.width = percent+"%";
 }
 
 function showResult(){
+    saveResult();
 
     document.getElementById("bgMusic").pause();
 
@@ -418,5 +419,41 @@ answered = true;
 }
 
 },1000);
+
+}
+
+async function saveResult(){
+
+const data = {
+
+nama: document.getElementById("playerName").value,
+
+skor: score,
+
+predikat: getGrade()
+
+};
+
+try{
+
+await fetch("https://sweetcoconut345-cell.github.io/statistika-adventure1/",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body: JSON.stringify(data)
+
+});
+
+console.log("Data berhasil dikirim");
+
+}catch(error){
+
+console.error("Gagal mengirim data:", error);
+
+}
 
 }
